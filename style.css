@@ -10,11 +10,12 @@
 }
 body{
     background-image: url(assets/bg-image.png);
-    
+    background-repeat: no-repeat;
     background-size: cover;
+    background-color: #291B1A;
 }
 #page{
-    
+
     width: 800px;
     padding: 24px;
     background-color: antiquewhite;
@@ -59,4 +60,16 @@ p{
 
 #about p + p{
     margin-top: 12px;
+}
+
+footer{
+    color: #573A37;
+    text-align: center;
+    padding-bottom: 48px;
+     z-index: 100;
+     color: #FAEBD7;
+}
+footer img{
+    width: 20px;
+     vertical-align: bottom;
 }
