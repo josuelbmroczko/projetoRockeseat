@@ -10,10 +10,11 @@
 }
 body{
     background-image: url(assets/bg-image.png);
- 
+    
     background-size: cover;
 }
 #page{
+    
     width: 800px;
     padding: 24px;
     background-color: antiquewhite;
